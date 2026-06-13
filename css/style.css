@@ -1,0 +1,898 @@
+/*TODO ************************* Start Global Style ********************************/
+:root{
+    --main-color: #CBFE1C;
+    --secondary-color : #0B0E13;
+    --third-color : #101624;
+    --color-gray:#1e2939;
+    --p-main-color:#c8cbd0;
+    --base-fs: .75rem;
+}
+
+*,
+*::after,
+*::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.base-fs{
+  font-size: var(--base-fs);
+}
+
+body{
+  margin: 0;
+  font-family: "Chakra Petch", sans-serif;
+  color: var(--secondary-color);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+  font-family: "Days One", sans-serif;
+}
+
+.main-color{
+    color: #CBFE1C;
+}
+
+.secondary-color
+{
+  color: var(--secondary-color);
+}
+
+.p-color{
+  color:var(--p-main-color) !important;
+}
+
+html::selection{
+	background-color: var(--main-color);
+	color: black;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button{
+  font-size: .7656rem !important;
+  color: black ;
+}
+
+ul{
+  padding: 0;
+  list-style: none;
+}
+
+/*! Start Main Title */
+.title{
+  text-align: center;
+  color: white;
+}
+
+.title p:first-child{
+  position: relative;
+  width: fit-content;
+  margin: auto;
+  font-weight: 700;
+}
+
+.title p:first-child::before{
+  content: "";
+  position: absolute;
+  width: 50%;
+  height: 2.5px;
+  left: -70%;
+  top: 50%;
+  transform: translateY(-50%);
+  background: linear-gradient(to right , rgba(0,0,0,0) 30% , rgb(203, 254, 28) 50% 100%);
+}
+
+.title p:first-child::after{
+  content: "";
+  position: absolute;
+  width: 50%;
+  height: 2.5px;
+  right: -70%;
+  top: 50%;
+  transform: translateY(-50%);
+  background: linear-gradient(to left , rgba(0,0,0,0) 20% , rgb(203, 254, 28) 50% 100%);
+}
+/*! End Main Title */
+
+/*! Start Button Shine Animation  */
+.my-btn {
+  background-color: var(--main-color) ;
+  position: relative;
+  overflow: hidden;
+  display: inline-block;
+  padding: 10px 24px;
+  font-weight: 700;
+  transition: opacity 0.2s ease;
+}
+
+.my-btn::after {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -200%; 
+  width: 80px; 
+  height: 250%; 
+  transform: rotate(30deg);
+
+  background: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0.0) 0%,
+    rgba(255, 255, 255, 0.4) 40%,
+    rgba(255, 255, 255, 0.7) 50%,
+    rgba(255, 255, 255, 0.4) 60%,
+    rgba(255, 255, 255, 0) 100%
+  );
+
+  transition: left 0.8s ease;
+}
+
+.my-btn:hover::after {
+  left: 130%; 
+}
+
+.my-btn:hover {
+  opacity: 0.9;
+}
+
+/*! End Button Shine Animation  */
+/*TODO ************************* End Global Style ********************************/
+
+
+/*TODO ************************* Start Navbar Style ********************************/
+.my-nav{
+  background-color: var(--secondary-color) !important;
+  border-bottom: 1.5px solid var(--color-gray);
+}
+
+.my-nav .nav-links a.active{
+  color: var(--main-color) !important;
+}
+
+.my-nav .navbar-toggler:focus{
+  box-shadow: none;
+}
+
+.my-nav .nav-links .nav-item a:hover,
+.my-nav .navbar-toggler:hover{
+  color: var(--main-color) !important;
+}
+
+
+.my-nav .nav-icons{
+  border-top: 1.5px solid var(--color-gray);  /*! nav border line */
+}
+
+.my-nav .nav-icons i{
+  font-size: 1.125rem;
+}
+
+.my-nav .nav-icons .my-btn{
+  background-color: var(--main-color);
+  color: var(--secondary-color);
+}
+
+.my-nav .nav-icons i:hover,
+.my-nav .nav-icons small:hover{
+  color: var(--main-color) !important;
+  cursor: pointer;
+}
+/*TODO ************************* End Navbar Style ********************************/
+
+
+/*TODO ************************* Strat Home Style ********************************/
+.home{
+  background-image: linear-gradient(rgba(0,0,0,0.9) , rgba(0,0,0,0.9))  , url(../images/hero-bg-H6PoyNYD.jpg);
+  background-position: center;
+  background-size: cover;
+}
+
+.home .title h1{
+  font-size: 1.9688rem;
+  font-weight: bold;
+}
+
+.home .title p{
+  color: var(--p-main-color);
+}
+
+.home .title .btn-2{
+  background-color: transparent ;
+  color: var(--main-color) ;
+  border: 2px solid var(--main-color);
+}
+
+.home .title .my-btn:hover{
+  background-color: var(--main-color);
+  color: var(--secondary-color);
+}
+
+.home .title .btn-2:hover{
+  background-color: var(--main-color) ;
+  color: black ;
+}
+
+.home .image{
+  height: 224px;
+  background-image: linear-gradient(273deg, rgba(18, 224, 114, 1) 13%, rgba(203, 254, 29, 1) 70%);
+  padding: 4px;
+}
+
+.home .layer{
+  position: absolute;
+  bottom: -25px;
+  left: -8px;
+  background-color: #0B0E13;
+  border: 1px solid var(--color-gray);
+  border-radius: 8px;
+  padding: 10px 6px;
+}
+/*TODO ************************* End Home Style ********************************/
+
+
+/*TODO ************************* Strt Our Games Style ********************************/
+
+.our-games{
+  background-color: var(--secondary-color);
+}
+
+.our-games .carousel-item .item .inner{
+  overflow: hidden;
+  position: relative;
+  border-radius: 16px;
+  border-width: 3px;
+  border-style: solid;
+  border-color: rgb(203, 254, 28,0);
+  transition: border-color .3s ease;
+}
+
+.our-games .carousel-item .item:hover .inner{
+  border-color: var(--main-color);
+  cursor: pointer;
+}
+
+.our-games .carousel-item .item .image{
+  height: 292px;
+}
+
+.our-games .carousel-item .item img{
+  display: block;
+  overflow: hidden;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.our-games .carousel-item .item:hover img{
+  transform: scale(1.1);
+}
+
+.our-games .carousel-item .item .badge-top{
+  position: absolute;
+  top: -40px;
+  left: 20px;
+  transition: top .3s ease;
+}
+
+.our-games .carousel-item .item .badge-top span{
+  background-color: rgba(0, 0, 0, 0.5) !important;
+  padding: 5px 10px;
+  font-size: .6563rem;
+}
+
+.our-games .carousel-item .item:hover .badge-top{
+  top: 10px;
+}
+
+.our-games .carousel-item .item .image-layer{
+  position: absolute;
+  bottom: -100%;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  background-image: linear-gradient(transparent 50% , rgba(201, 254, 28, 0.8) );
+  transition: bottom .3s ease;
+}
+
+.our-games .carousel-item .item:hover .image-layer{
+  bottom: 0;
+}
+
+.our-games .carousel-item .item .image-layer p{
+  padding-left: 20px;
+  font-weight: 700;
+}
+
+.our-games .carousel-control-prev,
+.our-games .carousel-control-next
+{
+  font-size: var(--base-fs);
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid white;
+  border-radius: 50%;
+}
+
+.our-games .carousel-btns .my-btn{
+  border-radius: 5px;
+  background-color: transparent;
+  color: var(--main-color);
+  border: 2px solid var(--main-color);
+}
+
+.our-games .carousel-btns .my-btn:hover{
+  background-color: var(--main-color) ;
+  color: var(--secondary-color);
+}
+
+.our-games .carousel-control-next:focus,
+.our-games .carousel-control-next:hover,
+.our-games .carousel-control-prev:focus, 
+.our-games .carousel-control-prev:hover{
+  color: var(--main-color) ;
+  border-color:  var(--main-color);
+}
+
+/*TODO ************************* End Our Games Style ********************************/
+
+/*TODO ************************* Start What-We-Do Style ********************************/
+
+.what-we-do{
+  background-color: var(--secondary-color);
+}
+
+.what-we-do .title p:last-child{
+  font-size: 1.3125rem;
+}
+
+.what-we-do .category .item{
+  overflow: hidden;
+  aspect-ratio: 1 / 1;
+}
+
+.what-we-do .category .item .inner{
+  background-color: #1A1A1A;
+  border: 1.5px solid var(--color-gray);
+  position: relative;
+  transition: border .3s ease;
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+}
+
+.what-we-do .category .inner::after{
+  content: "";
+  position: absolute;
+  border: 15px solid var(--main-color);
+  border-top-color: transparent ;
+  border-bottom-color: transparent ;
+  border-left-color: transparent ;
+  top: -40px;
+  left: -40px;
+  rotate: 45deg;
+  transition: top .3s ease, left .3s ease;
+}
+
+.what-we-do .category .inner:hover::after{
+  top: 0px;
+  left: 0px;
+}
+
+.what-we-do .category .inner::before{
+  content: "";
+  position: absolute;
+  border: 15px solid var(--main-color);
+  border-top-color: transparent ;
+  border-right-color: transparent ;
+  border-bottom-color: transparent ;
+  bottom: -40px;
+  right: -40px;
+  rotate: 45deg;
+  transition: bottom .3s ease, right .3s ease;
+}
+
+.what-we-do .category .inner:hover::before{
+  bottom: 0px;
+  right: 0px;
+}
+
+.what-we-do .category .special-item .inner::after,
+.what-we-do .category .special-item .inner::before
+{
+  display: none;
+}
+
+.what-we-do .category .item h3{
+  font-size: 1rem;
+  color: white;
+  font-weight: bold;
+}
+
+.what-we-do .category .item .icon{
+  width: 45px;
+  height: 45px;
+  border-radius: 8px;
+  background-color: #1E2939;
+  font-size: 1.125rem;
+  transition: background-color .3s ease;
+}
+
+.what-we-do .category .item:hover .icon{
+  background-color: var(--main-color);
+}
+
+.what-we-do .category .item:hover .icon > i{
+  color: var(--secondary-color);
+}
+
+.what-we-do .category .item:hover .inner{
+  border-color: var(--main-color);
+  cursor: pointer;
+}
+
+.what-we-do .separator-line{
+  width: 90%;
+  margin: auto;
+  height: 3px;
+  background-image: linear-gradient(to right ,rgb(0, 0, 0,1) , rgb(203, 254, 28,1) 30% 60%,rgb(0,0,0,1)  100%);
+  box-shadow: 0 0 8px 0px var(--main-color);
+}
+
+.what-we-do .teams {
+  overflow: hidden;
+  background-image: radial-gradient(rgb(203, 254, 28,.9)  0% 5%, rgba(11, 14, 19, 0) 70%  100%);
+}
+
+.what-we-do .teams .logo{
+  width: 70px;
+  height: 70px;
+  flex-shrink: 0;
+  animation: scroll 30s linear infinite;
+}
+
+.what-we-do .teams .to-right .logo{
+    animation-direction: reverse;
+}
+
+.what-we-do .teams .logo img{
+  border-radius: 8px;
+}
+
+.what-we-do .teams .to-right,
+.what-we-do .teams .to-left
+{
+  width: 95%;
+  margin: auto;
+  overflow: hidden;
+}
+
+.what-we-do .teams .to-right::after,
+.what-we-do .teams .to-left::after{
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(to right , rgb(22, 28, 38,.9) 0% 5% , rgb(0, 0, 0,0) 10% 90% ,rgb(22, 28, 38,.9) 95%  100%);
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-1000%);
+  }
+  
+}
+/*TODO ************************* End What-We-Do Style ********************************/
+
+
+/*TODO ************************* Start Our-Team Style ********************************/
+
+.our-team{
+  background-color: var(--secondary-color);
+}
+
+.our-team .title h2{
+  font-size: 2.625rem;
+  font-weight: 700;
+}
+
+.our-team .title p.p-color{
+  font-size: 1.125rem;
+}
+
+.our-team .item{
+  overflow: hidden;
+  border-radius: 1rem;
+  aspect-ratio: 2 / 1;
+}
+
+.our-team .item .inner::after{
+  content: '';
+  position: absolute;
+  inset: 0;
+  -webkit-backdrop-filter: grayscale() brightness(.9);
+  backdrop-filter: grayscale() brightness(.9);
+  z-index: 1;
+  transition: transform .8s ease;
+}
+
+.our-team .item .inner:hover::after{
+  transform: translateY(-100%);
+  cursor: pointer;
+}
+
+.our-team .item .image{
+  border-radius: 1rem;
+  overflow: hidden;
+}
+
+.our-team .item .image .img{
+  object-position: center;
+}
+
+.our-team .item .content{
+  height: 160px;
+  bottom: 0;
+  width: 100%;
+}
+
+.our-team .item .content h3{
+  font-size: 1.0938rem;
+}
+
+.our-team .item .content div.text-white p.main-color{
+  font-size: .875rem;
+}
+
+.our-team .item .content .rotated-text
+{
+  font-size: .9844rem;
+  writing-mode: vertical-rl;
+}
+/*TODO ************************* Start Our-Team Style ********************************/
+
+
+/*TODO ************************* Start contact-us Style ********************************/
+
+.contact-us{
+  background-image: linear-gradient( to right ,#101727 5% , #0C0F15 95% 100%);
+}
+
+.contact-us .title h2{
+  font-size: 2.625rem;
+  font-weight: bold;
+}
+
+.contact-us .title p.p-color{
+  font-size: 1.125rem;
+}
+
+.contact-us .card{
+  background-color: #1E2939;
+}
+
+.contact-us .card span{
+  width: 60px;
+  height: 60px;
+  background-color: var(--main-color);
+  color: var(--secondary-color);
+}
+
+.contact-us .card p{
+  color: #99A1AF;
+  font-size: .875rem;
+}
+
+.contact-us .contact-links
+{
+  background-image: linear-gradient(273deg, rgba(18, 224, 114, 1) 0%, rgb(202, 254, 31) 100%);
+}
+
+.contact-us .contact-links{
+  font-size: .875rem;
+}
+
+.contact-us .contact-links ul a{
+  display: flex;
+  position: relative;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--secondary-color);
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.contact-us .contact-links ul a::after{
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-color: rgb(203, 254, 28,.2);
+  opacity: 0;
+  transition: opacity .2s ease;
+}
+
+.contact-us .contact-links ul a:hover::after{
+  opacity: 1;
+}
+
+.contact-us form{
+  background-color: #1E2939;
+}
+
+.contact-us form label{
+  font-size: .75rem;
+  color: #D1D5DC;
+}
+
+.contact-us form input::placeholder,
+.contact-us form select::placeholder,
+.contact-us form textarea::placeholder{
+  color: #6F7783 ;
+}
+
+.contact-us form input,
+.contact-us form select,
+.contact-us form textarea{
+  background-color: #364153;
+  border-radius: .5rem;
+  padding-block: 10px;
+  border: 1.5px solid #4a5565;
+}
+
+.contact-us form select{
+  color: white;
+}
+
+.contact-us form textarea{
+  resize: none;
+}
+
+.contact-us form input:focus ,
+.contact-us form select:focus,
+.contact-us form textarea:focus {
+  background-color: #364153;
+  outline: 3px solid var(--main-color);
+  border-style: none;
+  box-shadow: none;
+}
+
+.contact-us form input.form-check-input{
+  border-radius: 1px;
+  width: 20px;
+  height: 20px;
+}
+
+.contact-us form .form-check label{
+  padding-left: 10px;
+}
+
+.contact-us form .my-btn:hover{
+  background-color: var(--main-color);
+}
+
+.contact-us .item .card-footer{
+  border-top: 0.5px solid #6F7783;
+}
+
+/*TODO ************************* End contact-us Style ********************************/
+
+
+/*TODO ************************* Start Footer Style ********************************/
+
+.footer div:not(:first-child) a{
+  font-size: .875rem;
+  line-height: 2.5rem;
+}
+
+.footer a:hover{
+  color: var(--main-color);
+}
+
+.footer .footer-bottom{
+  padding-top: 20px;
+  border-top: 1.5px solid #1E2939;
+  font-size: .875rem;
+}
+/*TODO ************************* Start Footer Style ********************************/
+
+
+/*TODO ************************* Start Media Query ********************************/
+/*? ====== sm ======== */
+@media screen and (min-width:576px) {
+  /*!======== Home ========= */
+  .home .title h1{
+    font-size: 2.8125rem;
+  }
+
+  .home .title p{
+    font-size: 1rem;
+  }
+
+  .home .title .home-btns .btn{
+    font-size: 1rem !important;
+    width: fit-content !important;
+  }
+
+  /*!======== Our Games ========= */
+
+  .our-games .carousel-item .item .image{
+    height: auto;
+  }
+
+}
+
+/*? ====== md ======== */
+@media screen and (min-width:768px) {
+  /*!======== Global =========== */
+  /*todo: Main Title md */
+  .title h2{
+    font-size: 3rem;
+    font-weight: 700;
+  }
+  .title p:first-child{
+    font-size: 1rem;
+  }
+  /*todo: End Main Title md */
+
+  /*!======== Home ========= */
+  .home .title h1{
+    font-size: 3.75rem;
+  }
+
+  .home .image{
+    height: 385px;
+  }
+  .home .layer{
+    padding: 20px;
+    left: -20px;
+  }
+
+  /*!======== Our Games ========= */
+  .our-games .carousel-control-prev,
+  .our-games .carousel-control-next
+  {
+    width: 50px;
+    height: 50px;
+    font-size: 1.125rem !important;
+  }
+
+  .our-games .carousel-btns .my-btn{
+    font-size: 1.125rem !important;
+    padding: 16px 32px;
+  }
+
+  /*todo: card's layer */
+  .our-games .carousel-item .item .image-layer p{
+    font-size: 1.125rem;
+  }
+
+  /*!======== What We Do ========= */
+  .what-we-do .title p:last-child{
+  font-size: 3rem;
+  }
+
+  .what-we-do .category .item .icon{
+    width: 60px;
+    height: 60px;
+  }
+
+  .what-we-do .separator-line{
+    width: 80%;
+  }
+
+  /*!======== Our Team ========= */
+  .our-team .title h2{
+  font-size: 2.8125rem;
+  }
+
+  .our-team .title p.p-color{
+    font-size: 1.25rem;
+  }
+
+    .our-team .item{
+    overflow: hidden;
+    border-radius: .875rem;
+    aspect-ratio: 1 / 1;
+  }
+
+  /*!======== Contact Us ========= */
+  .contact-us .title h2{
+  font-size: 2.8125rem;
+  }
+
+  .contact-us .title p.p-color{
+    font-size: 1.25rem;
+  }
+
+  .contact-us .contact-links p{
+    font-size: 1rem;
+  }
+  .contact-us form label{
+    font-size: .875rem;
+  }
+
+/*!======== Footer ========= */
+
+.footer div:not(:first-child) a{
+    font-size: 1rem;
+  }
+}
+
+/*? ====== lg ======== */
+@media screen and (min-width:992px) {
+  /*!======== Global ========= */
+  .my-btn::after {
+    width: 50px;
+  }
+
+  .home .title .home-btns .btn{
+    padding: 16px 32px;
+    font-weight: 700;
+  }
+
+  /*!======== Home ========= */
+  .home{
+  background-attachment: fixed;
+  }
+
+  /*!======== Navbar ========= */
+  .my-nav .nav-icons{
+    border-top: none;
+  }
+
+    /*!======== Our Games ========= */
+  .our-games .carousel-item .item .image{
+    height: 300px;
+  }
+
+  /*!======== What We Do ========= */
+  .what-we-do .category .inner::before,
+  .what-we-do .category .inner::after{
+    border-width: 20px;
+  }
+
+  .what-we-do .separator-line{
+    width: 50%;
+  }
+
+  .what-we-do .teams .logo{
+  width: 95px;
+  height: 95px;
+}
+
+  /*!======== Our Team ========= */
+  .our-team .title h2{
+  font-size: 3rem;
+  }
+
+  .our-team .item .content h3{
+    font-size: 1.25rem;
+  }
+
+  /*!======== Contact Us ========= */
+  .contact-us .title h2{
+  font-size: 3rem;
+  }
+
+}
+/*TODO ************************* End Media Query ********************************/
